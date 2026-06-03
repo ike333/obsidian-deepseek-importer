@@ -1,0 +1,10 @@
+{
+  "id": "deepseek-importer",
+  "name": "DeepSeek Importer",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "Import DeepSeek conversations into Obsidian notes via share links, with thinking process preserved.",
+  "author": "ike333",
+  "authorUrl": "https://github.com/ike333",
+  "isDesktopOnly": true
+}
